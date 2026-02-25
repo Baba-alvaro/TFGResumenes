@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "301020957114",
+    "project_id": "tfgproyecto-b854c",
+    "storage_bucket": "tfgproyecto-b854c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301020957114:android:aa8e8e7746c78947407583",
+        "android_client_info": {
+          "package_name": "com.example.TFGApplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq8woU76mr5BUyAPjDnLQbq1iMoqB_Org"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:301020957114:android:f60242d0d539fc7a407583",
+        "android_client_info": {
+          "package_name": "com.example.tfgapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDq8woU76mr5BUyAPjDnLQbq1iMoqB_Org"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
